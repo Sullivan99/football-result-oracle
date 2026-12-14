@@ -26,9 +26,13 @@ and interpret the page, and only agree when their extractions match exactly.
 ## Contract
 
 - `football_result_oracle.py` — the Intelligent Contract (Python, GenVM)
-- Deployed on GenLayer Studio (studionet) for the GenLayer Portal Builder
-  contribution. Contract address and test transactions are documented in the
-  Portal submission.
+- Deployed on GenLayer Studio (studionet): `0x27CE64b18202879a942dF9A9f4488D4D1b580d75`
+  - Explorer: https://explorer-studio.genlayer.com/address/0x27CE64b18202879a942dF9A9f4488D4D1b580d75
+  - Deploy tx: `0xdf5e2255bca047f563aa7ebd531b434bfadad5669b2da5c3d21ed7eff3ebce0c`
+  - Live test (13 Dec 2026): registered Malaga vs Barcelona with an Al Jazeera
+    match report as source; `resolve(0)` finalized with Malaga 0-6 Barcelona,
+    winner Barcelona; `check_prediction(0, 0, 6)` returned `exact_score`.
+  - Resolve tx: `0x99dac88b77f4a270b27a491ed98f5b8e9ab63613beab4a716aac7c527a97fc3a`
 
 ## Use cases
 

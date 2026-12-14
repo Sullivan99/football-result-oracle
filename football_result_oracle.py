@@ -1,8 +1,10 @@
-# v0.1.0
-from genlayer import *
+# v0.4.0
+# { "Depends": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0" }
+import genlayer as gl
+from genlayer.types import *
 import json
 
-class FootballResultOracle(gl.Contract):
+class FootballResultOracle(gl.contract.Contract):
     """Verifies a football match result from a public web page using
     validator consensus over web access + LLM extraction.
 
@@ -12,7 +14,7 @@ class FootballResultOracle(gl.Contract):
     the consensus result on-chain. check_prediction() then grades a
     predicted scoreline against the verified result.
     """
-    matches: TreeMap[u256, str]
+    matches: gl.storage.TreeMap[u256, str]
     next_id: u256
 
     def __init__(self):
